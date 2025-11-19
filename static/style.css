@@ -1,0 +1,244 @@
+/* Tema verde UVG */
+:root {
+    --uvg-green: #078b45;
+    --uvg-green-dark: #056a34;
+    --uvg-green-light: #d4edda;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar con estilo UVG */
+.navbar-uvg {
+    background: linear-gradient(135deg, var(--uvg-green) 0%, var(--uvg-green-dark) 100%);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Elementos con color UVG */
+.bg-uvg {
+    background-color: var(--uvg-green) !important;
+}
+
+.text-uvg {
+    color: var(--uvg-green) !important;
+}
+
+.border-uvg {
+    border-color: var(--uvg-green) !important;
+}
+
+.btn-uvg {
+    background-color: var(--uvg-green);
+    border-color: var(--uvg-green);
+    color: white;
+    font-weight: 600;
+}
+
+.btn-uvg:hover {
+    background-color: var(--uvg-green-dark);
+    border-color: var(--uvg-green-dark);
+    color: white;
+}
+
+.spinner-border.text-uvg {
+    color: var(--uvg-green) !important;
+}
+
+/* Cards */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+    font-weight: 600;
+}
+
+/* Info cards */
+.info-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid var(--uvg-green);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.info-card h5 {
+    margin-bottom: 1rem;
+}
+
+.info-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.info-card li {
+    padding: 0.3rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.info-card li:before {
+    content: "▸";
+    color: var(--uvg-green);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Metric boxes */
+.metric-box {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-left: 4px solid var(--uvg-green);
+    transition: transform 0.2s ease;
+}
+
+.metric-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.metric-box h6 {
+    color: #6c757d;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.metric-box .value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--uvg-green);
+    font-family: 'Courier New', monospace;
+}
+
+.metric-box .value.small {
+    font-size: 1.3rem;
+}
+
+/* Equation box */
+.equation-box {
+    background: var(--uvg-green-light);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--uvg-green);
+    text-align: center;
+    font-size: 1.1em;
+}
+
+/* Form elements */
+.form-select:focus,
+.form-range:focus {
+    border-color: var(--uvg-green);
+    box-shadow: 0 0 0 0.25rem rgba(7, 139, 69, 0.25);
+}
+
+.form-range::-webkit-slider-thumb {
+    background-color: var(--uvg-green);
+}
+
+.form-range::-moz-range-thumb {
+    background-color: var(--uvg-green);
+}
+
+.form-range::-ms-thumb {
+    background-color: var(--uvg-green);
+}
+
+/* Tables */
+.table {
+    background: white;
+}
+
+.table thead {
+    background-color: var(--uvg-green-light);
+}
+
+.table-bordered th,
+.table-bordered td {
+    border-color: #dee2e6;
+}
+
+.table-hover tbody tr:hover {
+    background-color: var(--uvg-green-light);
+}
+
+/* Badges */
+.badge.bg-success {
+    background-color: var(--uvg-green) !important;
+}
+
+/* Alerts */
+.alert-success {
+    background-color: var(--uvg-green-light);
+    border-color: var(--uvg-green);
+    color: var(--uvg-green-dark);
+}
+
+/* Images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Shadows */
+.shadow-sm {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08) !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar-brand img {
+        height: 40px !important;
+    }
+    
+    .navbar-brand span {
+        font-size: 0.9rem;
+    }
+    
+    .metric-box {
+        margin-bottom: 1rem;
+    }
+    
+    .info-card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Smooth transitions */
+* {
+    transition: all 0.2s ease-in-out;
+}
+
+button, .btn {
+    transition: all 0.3s ease !important;
+}
+
+/* Loading state */
+#loading {
+    animation: fadeIn 0.3s;
+}
+
+#results {
+    animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
